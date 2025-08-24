@@ -1,0 +1,23 @@
+{
+  "name": "FixiDesk - AI-Powered Helpdesk Platform",
+  "short_name": "FixiDesk",
+  "description": "AI-powered helpdesk automation platform for businesses",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/fixidesk-favicon.ico",
+      "sizes": "16x16 32x32",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/fixidesk-logo-light.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
